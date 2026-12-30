@@ -13,3 +13,12 @@ dist-ssr
 
 # Ignore package files
 *.tgz
+
+# VS Code personal settings
+.vscode/
+
+# Secrets and local config
+.env
+*.pem
+*.key
+*.pfx
